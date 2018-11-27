@@ -25,14 +25,14 @@
         gcloud components update 
 
 6. Make your desired changes to the code
-7. Deploy the new code to App Engine to test
+7. **Make sure the App Engine app _and_ the PostgreSQL database** are powered on in the google cloud console
+8. Deploy the new code to App Engine to test
         
         mvn clean package
         mvn endpoints-framework:openApiDocs
         gcloud endpoints services deploy target/openapi-docs/openapi.json
         mvn appengine:deploy
 
-8. **Make sure the App Engine app _and_ the PostgreSQL database** are powered on in the google cloud console
 9. Test your changes
 10. Commit your the changes to your branch
 11. Return to step 6
