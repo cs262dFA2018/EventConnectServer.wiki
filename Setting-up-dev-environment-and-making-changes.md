@@ -34,6 +34,8 @@
         mvn appengine:deploy
 
 9. Test your changes
+
+   To connect to the SQL database directly `gcloud sql connect calvincs262-fall2018-cs262d-db --user=postgres --quiet`
 10. Commit your the changes to your branch
 11. Return to step 6
 12. Eventually exit the loop
