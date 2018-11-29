@@ -27,6 +27,7 @@
    * `mvn endpoints-framework:openApiDocs`
    * `gcloud endpoints services deploy target/openapi-docs/openapi.json`
    * `mvn appengine:deploy`
+   * Alternatively run `deploy.sh`
 9. Test your changes
    * To connect to the SQL database directly: `gcloud sql connect calvincs262-fall2018-cs262d-db --user=postgres --quiet`
 10. Commit your the changes to your branch
